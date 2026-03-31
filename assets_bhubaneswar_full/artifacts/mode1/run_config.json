@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "example": "ex09_full_trunk/full_trunk_mode1_smoke",
+  "data_dir": "data/pilots/bhubaneswar_full/trunk",
+  "run_name": "smoke",
+  "timestamp": "2026-03-25T12:54:00.082996",
+  "coupling_mode": 1,
+  "T_end_s": 21600.0,
+  "dt_s": 5.0,
+  "report_dt_s": 1200.0,
+  "params": {
+    "damping_factor": 0.55,
+    "orifice_coeff": 0.67,
+    "h_dry": 0.0001
+  },
+  "grid": {
+    "Nx": 192,
+    "Ny": 218,
+    "dx_m": 80.0,
+    "n_cells": 41856,
+    "dem_min_m": -24.99831199645996,
+    "dem_max_m": 106.0
+  },
+  "network": {
+    "n_nodes": 1713,
+    "n_junctions": 1712,
+    "n_pipes": 1712,
+    "collision_cells": 343,
+    "max_nodes_per_cell": 9
+  },
+  "rainfall": {
+    "peak_mm_hr": 40.34762678202242,
+    "total_mm": 119.85227108947957,
+    "storm_duration_s": 21600.0,
+    "source": "storm_rainfall_trunk.csv"
+  },
+  "mode12_scaling": {
+    "scale_factor": 4.980376583022718,
+    "total_sub_area_m2": 54568990.144863315
+  },
+  "pass_threshold": "drainage_mass_error < 0.5%, V_outfall > 0"
+}

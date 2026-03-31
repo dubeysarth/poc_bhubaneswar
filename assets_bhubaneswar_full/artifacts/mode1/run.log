@@ -1,0 +1,51 @@
+2026-03-25 12:53:58,868 INFO  Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-03-25 12:53:59,819 INFO  ============================================================
+2026-03-25 12:53:59,819 INFO  Mode 1 Full-Domain Smoke — Bhubaneswar FULL TRUNK (P5)
+2026-03-25 12:53:59,819 INFO  ============================================================
+2026-03-25 12:53:59,819 INFO  Data dir       : data/pilots/bhubaneswar_full/trunk
+2026-03-25 12:53:59,820 INFO  Results        : results/pilots/bhubaneswar_full/trunk/mode1/smoke_20260325_125358
+2026-03-25 12:53:59,820 INFO  Grid           : 192×218 cells, dx=80.0 m (15×17 km domain)
+2026-03-25 12:54:00,082 INFO  DEM            : min=-25.00 m, max=106.00 m (neg. values = river channel artifact)
+2026-03-25 12:54:00,082 INFO  Network        : 1712 junctions + 1 outfall, 1712 pipes
+2026-03-25 12:54:00,082 INFO  Collision cells: 343 (max 9 nodes/cell); Mode 1: no surface impact
+2026-03-25 12:54:00,082 INFO  Scale factor   : 4.9804  (total_sub_area=54568990 m²)
+2026-03-25 12:54:00,082 INFO  Rain peak      : 40.3 mm/hr, total 119.9 mm, storm 6.0 h
+2026-03-25 12:54:00,082 INFO  T_end=21600 s (6.0 h), dt=5.0 s
+2026-03-25 12:54:00,082 INFO  Note: PARAMS damping_factor=0.55 (bhubaneswar_full profile)
+2026-03-25 12:54:00,084 INFO  Run config saved → results/pilots/bhubaneswar_full/trunk/mode1/smoke_20260325_125358/run_config.json
+2026-03-25 12:54:24,268 INFO  System overview saved → results/pilots/bhubaneswar_full/trunk/mode1/smoke_20260325_125358/system_overview.png
+2026-03-25 12:54:24,427 INFO  Starting simulation ...
+2026-03-25 12:54:50,190 INFO  t=  1200 s (0.3h) | step=  240 | rain=9.465e-07 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=2394.132 m³ | V_outfall=52.989 m³ | rel_err=2.55e-07 | wall=26 s
+2026-03-25 12:55:12,705 INFO  t=  2400 s (0.7h) | step=  480 | rain=1.689e-06 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=2918.158 m³ | V_outfall=151.575 m³ | rel_err=2.11e-07 | wall=48 s
+2026-03-25 12:55:34,134 INFO  t=  3600 s (1.0h) | step=  720 | rain=2.789e-06 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=3562.440 m³ | V_outfall=320.224 m³ | rel_err=1.72e-07 | wall=70 s
+2026-03-25 12:55:56,468 INFO  t=  4800 s (1.3h) | step=  960 | rain=4.265e-06 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=4247.928 m³ | V_outfall=587.450 m³ | rel_err=1.45e-07 | wall=92 s
+2026-03-25 12:56:19,298 INFO  t=  6000 s (1.7h) | step= 1200 | rain=6.038e-06 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=4902.345 m³ | V_outfall=979.645 m³ | rel_err=1.30e-07 | wall=115 s
+2026-03-25 12:56:42,507 INFO  t=  7200 s (2.0h) | step= 1440 | rain=7.912e-06 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=5403.695 m³ | V_outfall=1512.803 m³ | rel_err=1.18e-07 | wall=138 s
+2026-03-25 12:57:05,651 INFO  t=  8400 s (2.3h) | step= 1680 | rain=9.599e-06 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=5770.148 m³ | V_outfall=2184.140 m³ | rel_err=1.10e-07 | wall=161 s
+2026-03-25 12:57:28,822 INFO  t=  9600 s (2.7h) | step= 1920 | rain=1.078e-05 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=6015.942 m³ | V_outfall=2967.130 m³ | rel_err=1.05e-07 | wall=184 s
+2026-03-25 12:57:51,887 INFO  t= 10800 s (3.0h) | step= 2160 | rain=1.121e-05 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=6087.601 m³ | V_outfall=3812.997 m³ | rel_err=1.01e-07 | wall=207 s
+2026-03-25 12:58:10,873 INFO  t= 12000 s (3.3h) | step= 2400 | rain=1.079e-05 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=6035.190 m³ | V_outfall=4659.406 m³ | rel_err=9.99e-08 | wall=226 s
+2026-03-25 12:58:27,136 INFO  t= 13200 s (3.7h) | step= 2640 | rain=9.611e-06 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=5834.255 m³ | V_outfall=5443.898 m³ | rel_err=9.84e-08 | wall=243 s
+2026-03-25 12:58:47,018 INFO  t= 14400 s (4.0h) | step= 2880 | rain=7.927e-06 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=5431.549 m³ | V_outfall=6117.383 m³ | rel_err=9.75e-08 | wall=263 s
+2026-03-25 12:59:04,046 INFO  t= 15600 s (4.3h) | step= 3120 | rain=6.053e-06 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=4966.286 m³ | V_outfall=6652.931 m³ | rel_err=9.80e-08 | wall=280 s
+2026-03-25 12:59:25,244 INFO  t= 16800 s (4.7h) | step= 3360 | rain=4.279e-06 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=4343.509 m³ | V_outfall=7047.387 m³ | rel_err=9.89e-08 | wall=301 s
+2026-03-25 12:59:48,225 INFO  t= 18000 s (5.0h) | step= 3600 | rain=2.800e-06 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=3606.137 m³ | V_outfall=7316.496 m³ | rel_err=9.95e-08 | wall=324 s
+2026-03-25 13:00:11,260 INFO  t= 19200 s (5.3h) | step= 3840 | rain=1.696e-06 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=2959.506 m³ | V_outfall=7486.551 m³ | rel_err=1.00e-07 | wall=347 s
+2026-03-25 13:00:30,268 INFO  t= 20400 s (5.7h) | step= 4080 | rain=9.514e-07 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=2417.141 m³ | V_outfall=7586.085 m³ | rel_err=1.02e-07 | wall=366 s
+2026-03-25 13:00:53,375 INFO  t= 21600 s (6.0h) | step= 4320 | rain=4.940e-07 m/s | peak_y=4.8000 m | max_fill=1.00 | V_drain=2019.545 m³ | V_outfall=7640.044 m³ | rel_err=1.03e-07 | wall=389 s
+2026-03-25 13:00:53,378 INFO  ────────────────────────────────────────────────────────────
+2026-03-25 13:00:53,378 INFO  Complete: 389.0 s wall time (6.5 min), 4320 steps, 0.0900 s/step
+2026-03-25 13:00:53,378 INFO  V_rain_cum : 6540083.0427 m³
+2026-03-25 13:00:53,379 INFO  V_outfall  : 7640.0443 m³
+2026-03-25 13:00:53,379 INFO  V_overflow : 6530424.1261 m³
+2026-03-25 13:00:53,379 INFO  V_drain    : 2019.5446 m³
+2026-03-25 13:00:53,379 INFO  rel_error  : 1.0279e-07
+2026-03-25 13:00:53,379 INFO  PASS — drainage mass conservation < 0.5%%
+2026-03-25 13:00:53,379 INFO  PASS — outfall active (7640.0443 m³)
+2026-03-25 13:00:53,380 INFO  Budget CSV saved → results/pilots/bhubaneswar_full/trunk/mode1/smoke_20260325_125358/budget_log.csv
+2026-03-25 13:01:04,308 INFO  Forcing summary saved → results/pilots/bhubaneswar_full/trunk/mode1/smoke_20260325_125358/forcing_summary.png
+2026-03-25 13:01:19,601 INFO  Animation.save using <class 'matplotlib.animation.PillowWriter'>
+2026-03-25 13:01:31,914 INFO  Network animation saved → results/pilots/bhubaneswar_full/trunk/mode1/smoke_20260325_125358/network_animation.gif  (18 frames, 3 fps)
+2026-03-25 13:01:31,914 INFO  Outputs → results/pilots/bhubaneswar_full/trunk/mode1/smoke_20260325_125358
+2026-03-25 13:01:31,914 INFO  ============================================================
+2026-03-25 13:01:31,914 INFO  Summary: rel_error=1.0279e-07, V_outfall=7640.0443 m³, wall=6.5 min

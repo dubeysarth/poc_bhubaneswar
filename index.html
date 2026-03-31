@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhubaneswar Flood Dashboard</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="studio-header">
+    <div class="studio-shell">
+      <div class="dd-hero studio-hero">
+        <div>
+          <p class="studio-eyebrow">Interactive Dashboard</p>
+          <h1>Bhubaneswar Flood Dashboard</h1>
+          <p class="studio-sub" id="hero-sub"></p>
+          <div class="studio-kpis" id="hero-kpis"></div>
+        </div>
+
+        <div class="studio-control-panel">
+          <p class="studio-control-head">Dataset</p>
+          <div class="dataset-switch" role="group" aria-label="Dataset selector">
+            <button class="dataset-btn" type="button" data-dataset="pilot">Pilot</button>
+            <button class="dataset-btn active" type="button" data-dataset="full">Full City</button>
+          </div>
+        </div>
+      </div>
+
+      <nav class="tab-bar" role="tablist" aria-label="Dashboard tabs">
+        <button class="tab-btn active" type="button" data-tab-target="overview" aria-selected="true">Overview</button>
+        <button class="tab-btn" type="button" data-tab-target="compare" aria-selected="false">Compare</button>
+        <button class="tab-btn" type="button" data-tab-target="flood" aria-selected="false">Flood</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="studio-shell">
+    <section class="studio-section tab-panel active" data-tab-panel="overview">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Overview</p>
+          <h2>Network Overview</h2>
+          <p id="overview-sub"></p>
+        </div>
+        <div class="section-chip-row" id="overview-chips"></div>
+      </div>
+
+      <div class="section-grid">
+        <div>
+          <div id="map-overview" class="dd-map studio-map"></div>
+          <p class="dd-map-caption" id="overview-caption"></p>
+        </div>
+
+        <aside class="aside-stack">
+          <div class="info-card">
+            <h3>What Is Shown</h3>
+            <p id="overview-note"></p>
+          </div>
+
+          <article class="reference-card">
+            <img src="./img/road_subset_citywide.png" alt="Road subset visualization" />
+            <div class="card-body">
+              <p class="card-kicker">Road Subset</p>
+              <p class="card-title" id="road-figure-title"></p>
+              <p class="card-note" id="road-figure-note"></p>
+            </div>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <section class="studio-section tab-panel" data-tab-panel="compare">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Compare</p>
+          <h2>Network Comparison</h2>
+          <p id="compare-sub"></p>
+        </div>
+      </div>
+
+      <div class="compare-toolbar">
+        <div class="dd-map-toolbar">
+          <label class="dd-map-toolbar-label">
+            Swipe balance
+            <input class="dd-map-slider" type="range" id="compare-slider" min="0" max="100" value="50" />
+          </label>
+
+          <div class="compare-copy">
+            <div class="compare-stat">
+              <strong>Left view</strong>
+              <span id="compare-left-text"></span>
+            </div>
+            <div class="compare-stat">
+              <strong>Right view</strong>
+              <span id="compare-right-text"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="compare-map" class="dd-map studio-map"></div>
+      <p class="dd-map-caption" id="compare-caption"></p>
+    </section>
+
+    <section class="studio-section tab-panel" data-tab-panel="flood">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Flood</p>
+          <h2>Coupled Flood Replay</h2>
+          <p id="flood-sub"></p>
+        </div>
+      </div>
+
+      <div class="section-grid">
+        <div>
+          <div class="flood-toolbar">
+            <div class="dd-map-toolbar dd-player-controls">
+              <label class="dd-map-toolbar-label">
+                Time sample
+                <input class="dd-map-slider" type="range" id="flood-slider" min="0" max="0" value="0" />
+              </label>
+
+              <div class="flood-buttons">
+                <button class="dd-map-button" id="flood-prev" type="button">Prev</button>
+                <button class="dd-map-button" id="flood-play" type="button">Play</button>
+                <button class="dd-map-button" id="flood-next" type="button">Next</button>
+                <button class="dd-map-button" id="flood-reset" type="button">Reset</button>
+              </div>
+
+              <div class="dd-player-timestamp" id="flood-time">t = 0 min</div>
+              <div class="dd-player-summary" id="flood-summary"></div>
+            </div>
+          </div>
+
+          <div id="map-flood" class="dd-map studio-map"></div>
+          <p class="dd-map-caption" id="flood-caption"></p>
+
+          <div class="legend-card">
+            <h3 id="flood-legend-title"></h3>
+            <p id="flood-note"></p>
+            <div class="legend-bar" id="flood-legend-bar"></div>
+            <div class="legend-scale" id="flood-legend-scale"></div>
+            <div class="studio-mini-note" id="flood-mini-note"></div>
+          </div>
+        </div>
+
+        <aside class="aside-stack">
+          <div class="info-card">
+            <h3>Reference Views</h3>
+            <div class="reference-grid" id="reference-grid"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

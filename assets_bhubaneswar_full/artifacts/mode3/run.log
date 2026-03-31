@@ -1,0 +1,65 @@
+2026-03-25 13:26:56,298 INFO  Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-03-25 13:26:57,263 INFO  ============================================================
+2026-03-25 13:26:57,263 INFO  Mode 3 Full-Domain — Bhubaneswar FULL TRUNK (P5)
+2026-03-25 13:26:57,264 INFO  ============================================================
+2026-03-25 13:26:57,264 INFO  Data dir       : data/pilots/bhubaneswar_full/trunk
+2026-03-25 13:26:57,264 INFO  Results        : results/pilots/bhubaneswar_full/trunk/mode3/smoke_20260325_132656
+2026-03-25 13:26:57,264 INFO  Grid           : 192×218 cells, dx=80.0 m (15×17 km domain)
+2026-03-25 13:26:57,549 INFO  DEM (corrected): min=-25.00 m, max=106.00 m (slope-limited to 0.30 m/m)
+2026-03-25 13:26:57,550 INFO  Network        : 1712 junctions + 1 outfall, 1712 pipes
+2026-03-25 13:26:57,550 INFO  Collision cells: 343 (max 9 nodes/cell)
+2026-03-25 13:26:57,550 INFO    apply_exchange_to_surface uses scatter-add → multi-node contributions accumulate.
+2026-03-25 13:26:57,550 INFO    Inlet flux may slightly over-drain shared cells; acceptable within Mode 3 physics.
+2026-03-25 13:26:57,550 INFO    sys_rel_error threshold relaxed to 5% for Mode 3 with 343 collision cells.
+2026-03-25 13:26:57,550 INFO  Rain peak      : 40.3 mm/hr, total 119.9 mm, storm 6.0 h
+2026-03-25 13:26:57,550 INFO  Mode 3         : rain→surface→inlet capture→drain + surcharge→surface
+2026-03-25 13:26:57,550 INFO  V_rain domain  : 267878400 m² (192×218 cells × 6400 m²/cell)
+2026-03-25 13:26:57,550 INFO  T_end=21600 s (6.0 h), dt=2.0 s
+2026-03-25 13:26:57,550 INFO  Note: PARAMS damping_factor=0.55 (bhubaneswar_full profile)
+2026-03-25 13:26:57,552 INFO  Run config saved → results/pilots/bhubaneswar_full/trunk/mode3/smoke_20260325_132656/run_config.json
+2026-03-25 13:27:22,772 INFO  System overview saved → results/pilots/bhubaneswar_full/trunk/mode3/smoke_20260325_132656/system_overview.png
+2026-03-25 13:27:35,724 INFO  Starting simulation ...
+2026-03-25 13:28:55,465 INFO  t=  1200 s (0.3h) | step=  600 | rain=9.479e-07 m/s | peak_y=4.8000 m | V_drain=1989.367 m³ | V_surf=223745.6562 m³ | V_inlet=214074.415 m³ | V_surge=212068.296 m³ | overflow=294 | max_h=1.608e-02 m | sys_err=3.14e-03 | wall=80 s
+2026-03-25 13:30:11,832 INFO  t=  2400 s (0.7h) | step= 1200 | rain=1.691e-06 m/s | peak_y=4.8000 m | V_drain=2483.052 m³ | V_surf=641290.6875 m³ | V_inlet=832457.303 m³ | V_surge=829864.734 m³ | overflow=353 | max_h=3.590e-02 m | sys_err=5.53e-03 | wall=156 s
+2026-03-25 13:31:28,154 INFO  t=  3600 s (1.0h) | step= 1800 | rain=2.793e-06 m/s | peak_y=4.8000 m | V_drain=3283.983 m³ | V_surf=1352669.5000 m³ | V_inlet=1720979.709 m³ | V_surge=1717312.285 m³ | overflow=487 | max_h=6.278e-02 m | sys_err=5.45e-03 | wall=232 s
+2026-03-25 13:32:35,768 INFO  t=  4800 s (1.3h) | step= 2400 | rain=4.269e-06 m/s | peak_y=4.8000 m | V_drain=4205.103 m³ | V_surf=2477439.5000 m³ | V_inlet=3011076.802 m³ | V_surge=3005884.250 m³ | overflow=670 | max_h=9.906e-02 m | sys_err=5.86e-03 | wall=300 s
+2026-03-25 13:33:47,104 INFO  t=  6000 s (1.7h) | step= 3000 | rain=6.042e-06 m/s | peak_y=4.8000 m | V_drain=5032.842 m³ | V_surf=4120668.7500 m³ | V_inlet=4702349.138 m³ | V_surge=4695190.228 m³ | overflow=842 | max_h=1.871e-01 m | sys_err=5.98e-03 | wall=371 s
+2026-03-25 13:35:01,954 INFO  t=  7200 s (2.0h) | step= 3600 | rain=7.917e-06 m/s | peak_y=4.8000 m | V_drain=5540.010 m³ | V_surf=6339283.0000 m³ | V_inlet=6771002.491 m³ | V_surge=6761521.014 m³ | overflow=957 | max_h=3.222e-01 m | sys_err=5.88e-03 | wall=446 s
+2026-03-25 13:36:13,640 INFO  t=  8400 s (2.3h) | step= 4200 | rain=9.602e-06 m/s | peak_y=4.8000 m | V_drain=5995.346 m³ | V_surf=9104295.0000 m³ | V_inlet=9132503.468 m³ | V_surge=9120173.380 m³ | overflow=1026 | max_h=5.240e-01 m | sys_err=5.45e-03 | wall=518 s
+2026-03-25 13:37:27,737 INFO  t=  9600 s (2.7h) | step= 4800 | rain=1.078e-05 m/s | peak_y=4.8000 m | V_drain=6295.746 m³ | V_surf=12286670.0000 m³ | V_inlet=11702365.193 m³ | V_surge=11686693.995 m³ | overflow=1086 | max_h=8.099e-01 m | sys_err=4.95e-03 | wall=592 s
+2026-03-25 13:38:43,911 INFO  t= 10800 s (3.0h) | step= 5400 | rain=1.121e-05 m/s | peak_y=4.8000 m | V_drain=6444.233 m³ | V_surf=15670169.0000 m³ | V_inlet=14388191.203 m³ | V_surge=14368817.738 m³ | overflow=1127 | max_h=1.110e+00 m | sys_err=4.67e-03 | wall=668 s
+2026-03-25 13:39:58,172 INFO  t= 12000 s (3.3h) | step= 6000 | rain=1.078e-05 m/s | peak_y=4.8000 m | V_drain=6502.058 m³ | V_surf=18992850.0000 m³ | V_inlet=17154715.921 m³ | V_surge=17131235.488 m³ | overflow=1130 | max_h=1.511e+00 m | sys_err=4.53e-03 | wall=742 s
+2026-03-25 13:41:13,936 INFO  t= 13200 s (3.7h) | step= 6600 | rain=9.607e-06 m/s | peak_y=4.8000 m | V_drain=6483.908 m³ | V_surf=22003322.0000 m³ | V_inlet=19947887.848 m³ | V_surge=19920115.201 m³ | overflow=1133 | max_h=1.934e+00 m | sys_err=4.43e-03 | wall=818 s
+2026-03-25 13:42:28,676 INFO  t= 14400 s (4.0h) | step= 7200 | rain=7.923e-06 m/s | peak_y=4.8000 m | V_drain=6421.137 m³ | V_surf=24514220.0000 m³ | V_inlet=22737283.485 m³ | V_surge=22705253.773 m³ | overflow=1121 | max_h=2.349e+00 m | sys_err=4.39e-03 | wall=893 s
+2026-03-25 13:43:44,689 INFO  t= 15600 s (4.3h) | step= 7800 | rain=6.049e-06 m/s | peak_y=4.8000 m | V_drain=6211.922 m³ | V_surf=26430404.0000 m³ | V_inlet=25460738.338 m³ | V_surge=25424597.995 m³ | overflow=1088 | max_h=2.748e+00 m | sys_err=4.40e-03 | wall=969 s
+2026-03-25 13:45:00,121 INFO  t= 16800 s (4.7h) | step= 8400 | rain=4.275e-06 m/s | peak_y=4.8000 m | V_drain=6048.980 m³ | V_surf=27752856.0000 m³ | V_inlet=28116171.654 m³ | V_surge=28075890.258 m³ | overflow=1057 | max_h=3.122e+00 m | sys_err=4.43e-03 | wall=1044 s
+2026-03-25 13:46:16,491 INFO  t= 18000 s (5.0h) | step= 9000 | rain=2.797e-06 m/s | peak_y=4.8000 m | V_drain=5853.645 m³ | V_surf=28557580.0000 m³ | V_inlet=30675846.428 m³ | V_surge=30631668.746 m³ | overflow=1024 | max_h=3.469e+00 m | sys_err=4.57e-03 | wall=1121 s
+2026-03-25 13:47:32,626 INFO  t= 19200 s (5.3h) | step= 9600 | rain=1.694e-06 m/s | peak_y=4.8000 m | V_drain=5641.629 m³ | V_surf=28952530.0000 m³ | V_inlet=33115441.165 m³ | V_surge=33067641.420 m³ | overflow=972 | max_h=3.797e+00 m | sys_err=4.81e-03 | wall=1197 s
+2026-03-25 13:48:48,691 INFO  t= 20400 s (5.7h) | step=10200 | rain=9.499e-07 m/s | peak_y=4.8000 m | V_drain=5462.914 m³ | V_surf=29044488.0000 m³ | V_inlet=35452457.742 m³ | V_surge=35401213.064 m³ | overflow=939 | max_h=4.114e+00 m | sys_err=5.08e-03 | wall=1273 s
+2026-03-25 13:50:04,480 INFO  t= 21600 s (6.0h) | step=10800 | rain=4.930e-07 m/s | peak_y=4.8000 m | V_drain=5268.894 m³ | V_surf=28933012.0000 m³ | V_inlet=37696735.159 m³ | V_surge=37642179.192 m³ | overflow=898 | max_h=4.430e+00 m | sys_err=5.33e-03 | wall=1349 s
+2026-03-25 13:50:04,487 INFO  ────────────────────────────────────────────────────────────
+2026-03-25 13:50:04,487 INFO  Complete: 1348.8 s wall time (22.5 min), 10800 steps, 0.1249 s/step
+2026-03-25 13:50:04,487 INFO  V_rain_cum  : 32105570.7926 m³  (whole domain 192×218 cells)
+2026-03-25 13:50:04,487 INFO  V_inlet_cum : 37696735.1593 m³  (surface → drain via orifice)
+2026-03-25 13:50:04,487 INFO  V_surge_cum : 37642179.1923 m³  (drain → surface)
+2026-03-25 13:50:04,487 INFO  V_outfall   : 49289.2752 m³
+2026-03-25 13:50:04,487 INFO  V_bc_out    : 3289203.5248 m³  (surface boundary outflow)
+2026-03-25 13:50:04,488 INFO  V_surf_final: 28933012.0000 m³
+2026-03-25 13:50:04,488 INFO  V_drain_fin : 5268.8936 m³
+2026-03-25 13:50:04,488 INFO  sys_residual: 1.7120e+05 m³
+2026-03-25 13:50:04,488 INFO  sys_rel_err : 5.3325e-03  (threshold < 5%)
+2026-03-25 13:50:04,488 INFO  PASS — system mass conservation < 5% (343 collision cells; relaxed threshold)
+2026-03-25 13:50:04,488 INFO  PASS — inlet capture occurred (37696735.1593 m³ from surface)
+2026-03-25 13:50:04,488 INFO  PASS — outfall active (49289.2752 m³)
+2026-03-25 13:50:04,488 INFO  NOTE — surcharge occurred (37642179.1923 m³ returned to surface)
+2026-03-25 13:50:04,489 INFO  Budget CSV saved → results/pilots/bhubaneswar_full/trunk/mode3/smoke_20260325_132656/budget_log.csv
+2026-03-25 13:50:15,322 INFO  Forcing summary saved → results/pilots/bhubaneswar_full/trunk/mode3/smoke_20260325_132656/forcing_summary.png
+2026-03-25 13:50:29,675 INFO  Animation.save using <class 'matplotlib.animation.PillowWriter'>
+2026-03-25 13:51:44,620 INFO  Coupled animation saved → results/pilots/bhubaneswar_full/trunk/mode3/smoke_20260325_132656/coupled_animation.gif  (18 frames, 3 fps)
+2026-03-25 13:51:45,549 INFO  Animation.save using <class 'matplotlib.animation.PillowWriter'>
+2026-03-25 13:51:57,887 INFO  Network animation saved → results/pilots/bhubaneswar_full/trunk/mode3/smoke_20260325_132656/network_animation.gif  (18 frames, 3 fps)
+2026-03-25 13:51:57,949 INFO  Animation.save using <class 'matplotlib.animation.PillowWriter'>
+2026-03-25 13:52:00,337 INFO  Depth animation saved → results/pilots/bhubaneswar_full/trunk/mode3/smoke_20260325_132656/surface_animation.gif  (18 frames, 3 fps)
+2026-03-25 13:52:00,338 INFO  Outputs → results/pilots/bhubaneswar_full/trunk/mode3/smoke_20260325_132656
+2026-03-25 13:52:00,338 INFO  ============================================================
+2026-03-25 13:52:00,338 INFO  Summary: sys_rel_error=5.3325e-03, V_inlet=37696735.1593 m³, V_outfall=49289.2752 m³, wall=22.5 min

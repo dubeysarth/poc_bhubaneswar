@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "example": "ex09_full_trunk/full_trunk_mode3",
+  "data_dir": "data/pilots/bhubaneswar_full/trunk",
+  "run_name": "smoke",
+  "timestamp": "2026-03-25T13:26:57.550781",
+  "coupling_mode": 3,
+  "T_end_s": 21600.0,
+  "dt_s": 2.0,
+  "report_dt_s": 1200.0,
+  "params": {
+    "damping_factor": 0.55,
+    "orifice_coeff": 0.67,
+    "h_dry": 0.0001
+  },
+  "grid": {
+    "Nx": 192,
+    "Ny": 218,
+    "dx_m": 80.0,
+    "n_cells": 41856,
+    "dem_min_m": -24.99831199645996,
+    "dem_max_m": 106.0
+  },
+  "network": {
+    "n_nodes": 1713,
+    "n_junctions": 1712,
+    "n_pipes": 1712,
+    "collision_cells": 343,
+    "max_nodes_per_cell": 9
+  },
+  "rainfall": {
+    "peak_mm_hr": 40.34762678202242,
+    "total_mm": 119.85227108947957,
+    "storm_duration_s": 21600.0,
+    "source": "storm_rainfall_trunk.csv",
+    "V_rain_note": "covers full Nx\u00d7Ny domain (Mode 3; no subcatchment scaling)"
+  },
+  "dem_corrected": true,
+  "dem_slope_max_mpm": 0.3,
+  "pass_threshold": "sys_mass_error < 5%, V_inlet > 0, V_outfall > 0",
+  "threshold_note": "5% relaxed threshold: Mode 3 + 343 collision cells (multi-node inlet over-drainage)"
+}
